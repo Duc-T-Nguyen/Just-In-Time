@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Blackboard//UTD eLearning//EN
+X-WR-CALNAME:UTD eLearning Spring 2027
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:utd-cs3345-001-lec@elearning.utdallas.edu
+SUMMARY:CS 3345.001 Data Structures and Algorithms
+DESCRIPTION:Regular lecture section.\nSyllabus: https://elearning.utdallas.edu/webapps/blackboard/execute/launcher?type=Course&id=_140211_1
+LOCATION:ECSS 2.410
+DTSTART;TZID=America/Chicago:20270118T100000
+DTEND;TZID=America/Chicago:20270118T111500
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE;COUNT=4
+EXDATE;TZID=America/Chicago:20270125T100000
+END:VEVENT
+BEGIN:VEVENT
+UID:utd-cs3345-001-lec@elearning.utdallas.edu
+RECURRENCE-ID;TZID=America/Chicago:20270127T100000
+SUMMARY:CS 3345.001 Data Structures (Room Change)
+LOCATION:ECSW 1.315
+DTSTART;TZID=America/Chicago:20270127T100000
+DTEND;TZID=America/Chicago:20270127T111500
+URL:https://elearning.utdallas.edu/webapps/blackboard/execute/launcher?type=Course&id=_140211_1
+END:VEVENT
+BEGIN:VEVENT
+UID:utd-cs3345-hw4@elearning.utdallas.edu
+SUMMARY:CS 3345: Homework 4 \, AVL Trees
+DESCRIPTION:Submit PDF on eLearning before midnight.
+DTSTART:20270123T055900Z
+DTEND:20270123T055900Z
+URL:https://elearning.utdallas.edu/webapps/assignment/uploadAssignment?course_id=_140211_1&content_id=_hw4
+END:VEVENT
+BEGIN:VEVENT
+UID:utd-math2418-exam1@elearning.utdallas.edu
+SUMMARY:MATH 2418: Midterm Exam 1
+DESCRIPTION:Evening exam. Details at https://elearning.utdallas.edu/webapps/assessment/take/launch.jsp?course_id=_139877_1
+DTSTART;TZID=Central Standard Time:20270204T190000
+DURATION:PT1H45M
+END:VEVENT
+BEGIN:VEVENT
+UID:utd-mlk-day@elearning.utdallas.edu
+SUMMARY:MLK Day — University Closed
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+END:VEVENT
+END:VCALENDAR

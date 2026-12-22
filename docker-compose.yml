@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: just-in-time-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: jit
+      POSTGRES_PASSWORD: jit
+      POSTGRES_DB: just_in_time
+    ports:
+      - "54329:5432"
+    volumes:
+      - jit-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jit -d just_in_time"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  jit-pgdata:

@@ -1,0 +1,2 @@
+ALTER TABLE "events" ADD COLUMN "priority_override" integer;--> statement-breakpoint
+ALTER TABLE "events" ADD CONSTRAINT "events_priority_override_range" CHECK ("events"."priority_override" IS NULL OR ("events"."priority_override" BETWEEN 0 AND 100));
